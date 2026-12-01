@@ -1,2 +1,2 @@
-def __init__(self,name):
-    #     self.name=name
+for i in range(voices.Count):
+#     print(f"  [{i}] {voices.Item(i).GetDescription()}")
