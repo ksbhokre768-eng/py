@@ -17,5 +17,5 @@ print(name[4])
 print("//**********//")
 
 # using loop to print all chracter
-for chracter in apple:
-    print (chracter)
+for word in apple:
+    print (word)

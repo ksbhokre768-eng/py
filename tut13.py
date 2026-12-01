@@ -15,7 +15,7 @@ print(len(str1.center(50)))
 print(len(str1))
 print(str1.endswith("!!!"))
 
-print(a.count("harry"))
+print(a.count("harry "))
 
 print(str1.endswith("to",4,10))
 print(str1[4:10])
